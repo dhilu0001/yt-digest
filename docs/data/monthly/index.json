@@ -1,6 +1,17 @@
 {
   "months": [
     {
+      "month": "2026-12",
+      "label": "December 2026",
+      "video_count": 1,
+      "executive_summary": "December 2026 brought a stark warning from Nate B Jones of AI News & Strategy Daily regarding the rapid transformation of the AI workplace by 2027. Companies are shifting towards 'deferred hiring' while making significant investments in 'agent infrastructure,' allowing AI to operate autonomously. A major development is AI's superior capability in cybersecurity, exemplified by 'CyberGuard AI' discovering 27 zero-day vulnerabilities in an 'Enterprise Data System'. This necessitates a critical re-evaluation of software engineering practices, moving from an 80/20 functional/hygiene split to a robust 50/50 approach, especially as AI implementation costs are 'going to zero'. Students must adapt to these 10 changes to thrive in the evolving AI landscape.",
+      "key_themes": [
+        "AI's Transformative Impact on the Job Market: Nate B Jones observes a clear trend towards 'deferred hiring' where companies are slowing recruitment, suggesting that AI allows for greater output with existing workforces. This indicates a fundamental shift in how organizations staff and scale, requiring students to consider different career entry strategies.",
+        "The Rise of Autonomous AI Systems: There is a significant and rapid investment by companies in developing 'agent infrastructure,' enabling AI systems to operate with increasing autonomy. This means AI is moving beyond simple tool usage to executing multi-step tasks and achieving goals independently, fundamentally changing human-AI collaboration.",
+        "AI as a Superior Cybersecurity Asset: AI tools are demonstrating advanced capabilities in identifying software vulnerabilities, surpassing human detection. An 'CyberGuard AI' tool, for example, pinpointed 27 previously undiscovered zero-day vulnerabilities in a crucial 'Enterprise Data System,' highlighting AI's critical role in digital defense."
+      ]
+    },
+    {
       "month": "2026-11",
       "label": "November 2026",
       "video_count": 1,
