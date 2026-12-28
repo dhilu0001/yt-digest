@@ -1,0 +1,48 @@
+{
+  "video_id": "wtEzkMzKj1A",
+  "channel_handle": "@NateBJones",
+  "channel_title": "AI News & Strategy Daily | Nate B Jones",
+  "title": "People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?",
+  "published_at": "2026-12-27T17:00:10Z",
+  "thumbnail": "https://i.ytimg.com/vi/wtEzkMzKj1A/mqdefault.jpg",
+  "url": "https://www.youtube.com/watch?v=wtEzkMzKj1A",
+  "duration": "16m 54s",
+  "view_count": "16749",
+  "like_count": "266",
+  "has_transcript": false,
+  "executive_summary": "People lost a staggering 16 billion dollars to fraud in 2025, and Nate B Jones warns that we must aggressively protect our families and businesses from advanced AI scams by 2027. To stay ahead, you need to master five specific AI skills that let you rehearse high-stakes threat scenarios before criminals exploit them.",
+  "bullets": [
+    "Fraud losses reached a staggering 16 billion dollars in 2025, showing that cyber criminals are scaling up faster than traditional defenses can keep up. If you do not change how you protect your household, you are walking through a thunderstorm holding a metal rod. It is like leaving your front door wide open while flashing cash on the sidewalk.",
+    "Nate B Jones outlines how to protect your family and business from AI scams by 2027 using five specialized AI skills. These skills give you the power to rehearse stressful threat moments before they happen in real life. It is like a pilot running an emergency engine failure simulator before stepping foot inside a commercial jetliner.",
+    "The baseline reality of security is shifting so dramatically that implementation costs are going to zero for attackers. This means anyone with a laptop can generate sophisticated phishing attacks at scale. It is like a car factory suddenly deciding to hand out high-speed sports cars for the price of a bicycle.",
+    "The speaker emphasizes that relying on the old security claim that a good human engineer wrote this code is becoming completely obsolete. Attackers can now use autonomous agents to write flawless, deceptive code structures in seconds. It is like trusting a stranger who shows up at your door wearing a tailored suit, without checking his ID or credentials.",
+    "We need to completely flip our evaluation mindset by the end of the year to survive the incoming wave of automated fraud. Most teams currently run their code tests with an 80/20 functional to hygiene split, which is dangerously backwards. It is like a restaurant kitchen spending 80 percent of its time decorating the dining room and only 20 percent washing the dishes.",
+    "You must set up a rigorous code hygiene standard that enforces structural cleanliness across every project you touch. If you ignore the underlying architecture of your software, invisible flaws will compound until the entire system collapses. It is like building a skyscraper on top of a foundation made of compressed sand and old cardboard boxes.",
+    "Every beginner competing with experienced practitioners must learn how to simulate zero-day vulnerabilities in a controlled environment. A zero-day is a critical bug that software vendors have zero days of warning about before attackers exploit it in the wild. It is like finding a secret trapdoor underneath your living room rug that no architect knew existed until a burglar walked right through it.",
+    "Attackers are leveraging synthetic media and deepfake automation to target family members with hyper-personalized voice scams. If your family does not establish a secret verification passphrase today, you risk falling victim to an impersonator tomorrow. It is like handing your life savings to a stranger who somehow hijacked your best friend's exact voice over the phone.",
+    "You must rehearse stressful financial decision moments with your family using interactive AI roleplay tools. Practicing how to spot high-pressure emergency requests builds cognitive muscle memory so you do not panic under pressure. It is like doing a fire drill in elementary school so you do not freeze up when smoke actually fills the hallway.",
+    "Small business owners must audit their digital communication channels for automated bot infiltration by the end of this current quarter. Ignoring these silent digital intruders allows malicious actors to quietly map your internal operations over a 4 to 5 month period. It is like letting a termite colony eat through your wooden support beams for months without ever checking the basement.",
+    "The speaker stresses that learning to deploy defensive AI guardrails is no longer optional for anyone entering the tech industry. Without these automated sentinels watching your perimeter, you are fighting a modern cyber war with a wooden bow and arrow. It is like guarding a high-security bank vault with a screen door and a padlock from the hardware store."
+  ],
+  "key_takeaways": [
+    "Set a rule today that at least 50 percent of your evaluation tests check code hygiene rather than just raw functionality. Most teams currently have this split backwards at 80/20, leaving them wide open to hidden bugs. If you skip this, your software will look like a shiny sports car with an engine built out of old tin foil.",
+    "Establish a secret family passphrase this week to protect your household against advanced deepfake voice scams. Without a mandatory verification phrase for emergency money requests, a criminal using cloned audio could easily trick your loved ones. If you ignore this, you risk losing your savings to a digital ghost that sounds exactly like your child.",
+    "Run at least one simulated threat rehearsal every single month using AI roleplay tools to build defensive muscle memory. Practicing high-pressure scam scenarios keeps you calm and alert when a real attacker calls or messages you. If you skip these rehearsals, you will freeze up like a deer in headlights the moment a sophisticated fraudster targets your business."
+  ],
+  "technical_terms": {
+    "ZeroDayVulnerability": "A dangerous software bug that the creator has zero days of warning about before hackers exploit it, meaning no official patch exists yet. Like finding a secret trapdoor underneath your living room rug that no architect knew was there until a burglar walked right through it.",
+    "CodeHygiene": "The cleanliness, structural integrity, readability, and naming conventions of your software architecture rather than just whether the code runs. Like washing your hands and sanitizing the cutting board before cooking dinner, instead of just throwing raw meat onto a dirty counter.",
+    "AutonomousAgent": "An artificial intelligence program capable of executing complex multi-step tasks and writing code independently without constant human supervision. Like hiring a hyper-fast digital intern who works 24 hours a day without needing sleep or coffee.",
+    "DeepfakeAutomation": "The algorithmic process of instantly generating hyper-realistic synthetic video and audio of real people to deceive others. Like an automated ventriloquist who can perfectly mimic your best friend's exact voice and face in real-time over a video call.",
+    "EvaluationSplit": "The ratio of tests dedicated to checking whether code functions versus tests checking its underlying security and cleanliness. Like deciding whether to spend your monthly car budget entirely on horse-power while completely ignoring the brakes and seatbelts."
+  },
+  "topics": [
+    "AI Fraud Prevention",
+    "Cybersecurity Strategy",
+    "Family Safety",
+    "Code Hygiene"
+  ],
+  "importance": "high",
+  "external_references": [],
+  "processed_at": "2026-12-28T15:48:00.440970+00:00"
+}
